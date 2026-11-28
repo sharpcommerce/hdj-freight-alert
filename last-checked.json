@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-27T21:53:26.221Z",
+  "checkedAt": "2026-11-28T20:50:22.547Z",
   "products": 2747,
   "skus": 2872,
   "byFlag": {
@@ -10,8 +10,8 @@
     "fs": 37
   },
   "costs": 597,
-  "version": "1.2.66",
-  "dataHash": "7c663a56de19",
+  "version": "1.2.67",
+  "dataHash": "1024cb4b7682",
   "listChanged": true,
   "source": "shopify"
 }
