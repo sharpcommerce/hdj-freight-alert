@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-01T03:43:50.413Z",
-  "products": 2747,
-  "skus": 2872,
+  "checkedAt": "2026-12-02T11:42:20.092Z",
+  "products": 2742,
+  "skus": 2867,
   "byFlag": {
     "fr": 605,
     "nf": 460,
     "sd": 1418,
-    "cd": 567,
+    "cd": 562,
     "fs": 37
   },
   "costs": 596,
-  "version": "1.2.69",
-  "dataHash": "909fdd31611f",
+  "version": "1.2.70",
+  "dataHash": "0793d9facbb1",
   "listChanged": true,
   "source": "shopify"
 }
